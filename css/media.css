@@ -1,0 +1,22 @@
+/* =======phone====== */
+@media only screen and (min-width: 576px) {
+
+}
+/* =======large-phone======= */
+@media only screen and (min-width: 768px) {
+
+}
+/* =====tablet======= */
+@media only screen and (min-width: 992px) {
+.parent{
+    grid-template-areas:
+    'header header header header'
+    'main main . sidebar'
+    'footer footer footer footer';
+}
+
+}
+/* ======computer======= */
+@media only screen and (min-width: 1200px) {
+
+}
